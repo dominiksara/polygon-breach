@@ -1,0 +1,23 @@
+/* Polygon Breach – support and privacy pages (GitHub Pages). Black and white like the game's menus. */
+:root { --bg: #0a0a0c; --panel: #121215; --line: #25252b; --text: #f2f2f4; --dim: #9a9aa4; --faint: #5c5c66; color-scheme: dark; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Helvetica Neue", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px max(20px, env(safe-area-inset-left)) 80px max(20px, env(safe-area-inset-right)); }
+header { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
+header svg { width: 36px; height: 36px; flex: none; }
+.brand { font-weight: 600; letter-spacing: .32em; font-size: 13px; text-transform: uppercase; color: var(--text); text-decoration: none; }
+h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; font-weight: 650; }
+h2 { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin: 40px 0 10px; font-weight: 600; }
+h3 { font-size: 17px; margin: 24px 0 4px; font-weight: 600; }
+p, li { color: #d8d8de; }
+.lead { color: var(--dim); margin: 0 0 8px; }
+a { color: var(--text); text-underline-offset: 3px; }
+ul { padding-left: 20px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 16px 0; }
+.mail { font-size: 18px; font-weight: 600; word-break: break-all; }
+.lang { display: flex; gap: 8px; margin: 18px 0 0; }
+.lang a { border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; text-decoration: none; color: var(--dim); font-size: 14px; }
+.lang a:hover, .lang a:focus-visible { color: var(--text); border-color: var(--faint); }
+hr { border: 0; border-top: 1px solid var(--line); margin: 56px 0 0; }
+footer { color: var(--faint); font-size: 13px; margin-top: 20px; }
+footer a { color: var(--dim); }
