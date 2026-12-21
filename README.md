@@ -1,7 +1,7 @@
 # Polygon Breach – support and privacy pages
 
 The two links App Store Connect asks for, as a tiny static site for GitHub Pages (no build step):
-`index.html`, `support.html`, `privacy.html`, `style.css`, `.nojekyll`. English first, German below (`#de`).
+`index.html`, `support.html`, `privacy.html`, `style.css`, `mark.svg`, `.nojekyll`. English first, German below (`#de`).
 
 When the game starts storing
 anything new, update privacy.html and its date first.

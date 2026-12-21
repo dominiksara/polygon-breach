@@ -4,7 +4,7 @@
 body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 system-ui, -apple-system, "Helvetica Neue", sans-serif; }
 main { max-width: 720px; margin: 0 auto; padding: 48px max(20px, env(safe-area-inset-left)) 80px max(20px, env(safe-area-inset-right)); }
 header { display: flex; align-items: center; gap: 14px; margin-bottom: 36px; }
-header svg { width: 36px; height: 36px; flex: none; }
+header img { flex: none; }
 .brand { font-weight: 600; letter-spacing: .32em; font-size: 13px; text-transform: uppercase; color: var(--text); text-decoration: none; }
 h1 { font-size: 30px; line-height: 1.2; margin: 0 0 8px; font-weight: 650; }
 h2 { font-size: 13px; letter-spacing: .2em; text-transform: uppercase; color: var(--dim); margin: 40px 0 10px; font-weight: 600; }
